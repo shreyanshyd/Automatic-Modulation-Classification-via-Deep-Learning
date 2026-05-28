@@ -1,0 +1,20 @@
+# Python Virtual Environments
+.venv/
+venv/
+env/
+
+# JetBrains / PyCharm Settings
+.idea/
+
+# Python Cache (Auto-generated files)
+__pycache__/
+*.pyc
+*.pyo
+
+# Heavy Data Files
+*.npy
+*.csv
+
+# Deep Learning Model Weights
+*.h5
+*.keras
